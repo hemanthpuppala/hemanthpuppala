@@ -1,36 +1,15 @@
-# 👋 Hi, I'm Hemanth Puppala
+# Hemanth Puppala
 
-Welcome to my GitHub profile!
+AI engineer at Denali in Redmond. I build AI agents and vision-language models and take them to production.
 
-- **🌐 [My Portfolio](https://hemanthpuppala.onrender.com/)**
-- **▶️ [Watch my Project's demo video](https://drive.google.com/file/d/1dzj92zqwzw2LIwWA5ypc9B0WfLhwS_XC/view)**
+**[hemanthpuppala.com](https://hemanthpuppala.com)**: my work, and an AI you can ask about it.
 
----
+## Selected work
 
-## About Me
+- **[Denali ReLo](https://hemanthpuppala.com/work/relo):** sorts returned clothes for resale, donation or disposal. Third place worldwide for Denali in the 2025 Cisco Innovation Challenge.
+- **[Pack Bench](https://hemanthpuppala.com/work/pack-bench):** a depth camera, AI and a 3D solver find the smallest safe box. Won Denali the 2026 Cisco + Splunk Powering Digital Resilience prize. Co-led with one other engineer.
+- **[Rainier-VL](https://hemanthpuppala.com/work/rainier-vl):** an open-weight 2.1B vision-language model for factory inspection. Co-author, paper accepted at IEEE EdgeCom 2026. [Model](https://huggingface.co/Denali-AI/Rainier-VL-2B-MTP)
+- **[Ekam](https://hemanthpuppala.com/work/ekam):** compares AI models across six inference engines before they ship.
+- **[Deer detection](https://hemanthpuppala.com/work/deer):** warns connected cars with a thermal camera. First author. [Paper](https://arxiv.org/abs/2509.18779)
 
-I'm an AI Engineer and Computer Engineering graduate student at Clemson University, passionate about building intelligent, real-world solutions with a strong focus on computer vision, LLMs, and agentic AI. I have 2+ years of end-to-end AI/ML development experience, ranging from preprocessing data and training models to deploying optimized pipelines on cloud and edge platforms. My work spans multi-modal perception, retrieval-augmented generation (RAG), and collaborative AI agent systems for enterprise and research.
-
-I've engineered computer vision and NLP solutions for autonomous vehicles, real-time document analysis, and production-grade knowledge management systems—leveraging tools like TensorFlow, PyTorch, LangChain, and LangGraph. I thrive on fast prototyping, performance optimization, and working with diverse teams to turn ideas into impactful products.
-
----
-
-## Projects
-
-- **Context-Aware Agentic AI System**: Multi-agent LLM orchestration with LangGraph and advanced prompt engineering for responsive, context-rich conversation and information retrieval.
-- **Enterprise RAG Platform**: OCR + LLM-based real-time knowledge pipeline for extracting and ranking insights from unstructured documents, deployed on AWS Bedrock.
-- **Autonomous Perception Pipelines**: Multi-camera object detection and hazard recognition for safety-critical systems (Clemson University research).
-- **Computer Vision for Autonomous Vehicles**: CNN/hybrid models for lane detection and sign classification.
-- **Production-Ready Backend APIs**: Node.js to .NET Core migrations and CI/CD pipelines for scalable enterprise applications.
-
-Check out other repositories below for more technical deep dives, code samples, and deployment-ready solutions.
-
----
-
-## Contact
-
-Feel free to reach out via [LinkedIn](https://www.linkedin.com/in/hemanth-puppala-93404921b/) or email (hemanthpuppala47@gmail.com) for collaboration, internships, or just to talk about AI and new tech.
-
----
-
-*Thank you for visiting my GitHub!*
+[LinkedIn](https://www.linkedin.com/in/hemanth-puppala-93404921b/) · [Email](mailto:hemanthpuppala47@gmail.com)
